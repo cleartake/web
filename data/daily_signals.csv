@@ -1,4 +1,53 @@
 date,ticker,company_name,layer,daily_return,benchmark_return,relative_move,signal_type,rank
+2026-12-17,NVDA,NVIDIA,Compute,11.75,3.19,8.56,Leader,1
+2026-12-17,AMD,AMD,Compute,11.6,3.19,8.41,Leader,2
+2026-12-17,MRVL,Marvell Technology,Compute,11.02,3.19,7.82,Leader,3
+2026-12-17,SMCI,Super Micro Computer,Compute,10.42,3.19,7.22,Leader,4
+2026-12-17,ON,ON Semiconductor,Compute,9.51,3.19,6.32,Leader,5
+2026-12-17,INTC,Intel,Compute,9.21,3.19,6.01,Leader,6
+2026-12-17,DELL,Dell Technologies,Compute,8.35,3.19,5.15,Leader,7
+2026-12-17,DDOG,Datadog,Platform,8.01,3.19,4.82,Leader,8
+2026-12-17,AVGO,Broadcom,Compute,7.87,3.19,4.67,Leader,9
+2026-12-17,ANET,Arista Networks,Compute,7.64,3.19,4.45,Leader,10
+2026-12-17,GFS,GlobalFoundries,Compute,7.32,3.19,4.12,Leader,11
+2026-12-17,MU,Micron,Compute,7.24,3.19,4.04,Leader,12
+2026-12-17,TSM,TSMC,Compute,7.11,3.19,3.92,Leader,13
+2026-12-17,QCOM,Qualcomm,Compute,6.87,3.19,3.68,Leader,14
+2026-12-17,ORCL,Oracle,Platform,6.81,3.19,3.62,Leader,15
+2026-12-17,PLTR,Palantir,Platform,6.47,3.19,3.28,Leader,16
+2026-12-17,HPE,Hewlett Packard Enterprise,Compute,6.33,3.19,3.14,Leader,17
+2026-12-17,TEAM,Atlassian,Platform,5.3,3.19,2.11,Leader,18
+2026-12-17,GOOGL,Alphabet,Platform,5.23,3.19,2.04,Leader,19
+2026-12-17,SNPS,Synopsys,Compute,5.14,3.19,1.95,Leader,20
+2026-12-17,NET,Cloudflare,Platform,5.08,3.19,1.89,Leader,21
+2026-12-17,ASML,ASML,Compute,5.02,3.19,1.83,Leader,22
+2026-12-17,CDNS,Cadence Design Systems,Compute,4.86,3.19,1.67,Leader,23
+2026-12-17,DUOL,Duolingo,Application,4.73,3.19,1.54,Leader,24
+2026-12-17,NOW,ServiceNow,Platform,4.25,3.19,1.05,Leader,25
+2026-12-17,MDB,MongoDB,Platform,4.05,3.19,0.86,Leader,26
+2026-12-17,MSFT,Microsoft,Platform,4.0,3.19,0.81,Leader,27
+2026-12-17,META,Meta,Platform,3.82,3.19,0.62,Leader,28
+2026-12-17,AMZN,Amazon,Platform,3.65,3.19,0.46,Leader,29
+2026-12-17,ESTC,Elastic,Platform,-3.82,3.19,-7.01,Laggard,1
+2026-12-17,DOCU,DocuSign,Application,-3.19,3.19,-6.38,Laggard,2
+2026-12-17,ZM,Zoom,Application,-1.07,3.19,-4.27,Laggard,3
+2026-12-17,TWLO,Twilio,Platform,-1.06,3.19,-4.25,Laggard,4
+2026-12-17,SHOP,Shopify,Application,-0.97,3.19,-4.16,Laggard,5
+2026-12-17,HUBS,HubSpot,Application,-0.05,3.19,-3.24,Laggard,6
+2026-12-17,PATH,UiPath,Application,0.22,3.19,-2.97,Laggard,7
+2026-12-17,ADBE,Adobe,Application,0.58,3.19,-2.61,Laggard,8
+2026-12-17,GTLB,GitLab,Platform,0.67,3.19,-2.52,Laggard,9
+2026-12-17,ADSK,Autodesk,Application,0.79,3.19,-2.4,Laggard,10
+2026-12-17,IBM,IBM,Platform,1.12,3.19,-2.07,Laggard,11
+2026-12-17,WDAY,Workday,Application,1.36,3.19,-1.83,Laggard,12
+2026-12-17,SNOW,Snowflake,Platform,1.47,3.19,-1.72,Laggard,13
+2026-12-17,INTU,Intuit,Application,1.53,3.19,-1.66,Laggard,14
+2026-12-17,OKTA,Okta,Platform,1.54,3.19,-1.65,Laggard,15
+2026-12-17,CRM,Salesforce,Application,1.59,3.19,-1.6,Laggard,16
+2026-12-17,AKAM,Akamai Technologies,Platform,1.88,3.19,-1.32,Laggard,17
+2026-12-17,U,Unity Software,Application,2.11,3.19,-1.08,Laggard,18
+2026-12-17,CRWD,CrowdStrike,Application,2.54,3.19,-0.66,Laggard,19
+2026-12-17,ZS,Zscaler,Application,2.58,3.19,-0.62,Laggard,20
 2026-12-16,AMD,AMD,Compute,9.3,1.16,8.14,Leader,1
 2026-12-16,SMCI,Super Micro Computer,Compute,9.25,1.16,8.09,Leader,2
 2026-12-16,DELL,Dell Technologies,Compute,8.17,1.16,7.01,Leader,3
