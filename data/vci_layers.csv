@@ -299,3 +299,6 @@ date,layer,layer_level,layer_return,companies_count,version
 2026-12-18,Compute,88.5059,0.00735,17,v1.0
 2026-12-18,Platform,93.64,0.019614,18,v1.0
 2026-12-18,Application,97.9802,0.018857,14,v1.0
+2026-12-24,Compute,88.4183,-0.000989,17,v1.0
+2026-12-24,Platform,94.6429,0.01071,18,v1.0
+2026-12-24,Application,99.6675,0.017221,14,v1.0

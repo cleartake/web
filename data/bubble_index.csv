@@ -1,5 +1,5 @@
 layer,bubble_index,valuation_level,valuation_acceleration,price_momentum,fundamental_divergence,companies_with_data,calculation_date,version
-Compute,0.44,0.204,0.674,0.424,0.5,17,2026-12-19,
-Platform,0.438,0.279,0.598,0.398,0.5,19,2026-12-19,
-Application,0.398,0.137,0.697,0.288,0.5,14,2026-12-19,
-Aggregate,0.42748,,,,,50,2026-12-19,v3.0
+Compute,0.441,0.204,0.686,0.417,0.5,17,2026-12-26,
+Platform,0.451,0.279,0.625,0.431,0.5,19,2026-12-26,
+Application,0.37,0.137,0.584,0.287,0.5,14,2026-12-26,
+Aggregate,0.42492,,,,,50,2026-12-26,v3.0
